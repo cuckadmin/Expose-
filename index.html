@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Velvet Nights | Exclusive Companionship</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-pink: #ff007f;
+            --dark-pink: #800040;
+            --black: #0a0a0a;
+            --surface: #1a1a1a;
+            --text-gray: #cccccc;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--black);
+            color: white;
+            font-family: 'Montserrat', sans-serif;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            letter-spacing: 2px;
+        }
+
+        /* Navigation */
+        nav {
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(0,0,0,0.9);
+            position: fixed;
+            width: 100%;
+            z-index: 1000;
+            border-bottom: 1px solid var(--dark-pink);
+        }
+
+        .logo {
+            color: var(--primary-pink);
+            font-size: 1.5rem;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 80vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.9)), url('img-1.jpg'); /* Using first image as cover */
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding-top: 80px;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 10px;
+            color: white;
+            text-shadow: 0 0 20px var(--primary-pink);
+        }
+
+        .hero p {
+            font-style: italic;
+            font-size: 1.2rem;
+            color: var(--primary-pink);
+        }
+
+        /* Gallery Grid */
+        .section-title {
+            text-align: center;
+            padding: 50px 0;
+            color: var(--primary-pink);
+            font-size: 2.5rem;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            padding: 0 5%;
+        }
+
+        .gallery-item {
+            position: relative;
+            height: 400px;
+            overflow: hidden;
+            border: 1px solid #333;
+            transition: 0.5s;
+        }
+
+        .gallery-item:hover {
+            border-color: var(--primary-pink);
+            box-shadow: 0 0 15px var(--primary-pink);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+            filter: grayscale(30%);
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+            filter: grayscale(0%);
+        }
+
+        /* Pricing Section */
+        .pricing {
+            padding: 80px 5%;
+            background: var(--surface);
+            margin-top: 50px;
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 30px;
+        }
+
+        .price-card {
+            background: var(--black);
+            padding: 40px 20px;
+            text-align: center;
+            border: 1px solid var(--dark-pink);
+            transition: 0.3s;
+            position: relative;
+        }
+
+        .price-card:hover {
+            transform: translateY(-10px);
+            background: linear-gradient(145deg, #1a1a1a, #2a0015);
+        }
+
+        .price-card h3 {
+            color: var(--primary-pink);
+            margin-bottom: 15px;
+            font-size: 1.8rem;
+        }
+
+        .price-card .cost {
+            font-size: 2.5rem;
+            font-weight: bold;
+            display: block;
+            margin-bottom: 20px;
+        }
+
+        .price-card ul {
+            list-style: none;
+            color: var(--text-gray);
+            margin-bottom: 30px;
+            font-size: 0.9rem;
+        }
+
+        .btn-book {
+            background: var(--primary-pink);
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            text-transform: uppercase;
+            font-weight: bold;
+            font-size: 0.8rem;
+            border-radius: 50px;
+            transition: 0.3s;
+        }
+
+        .btn-book:hover {
+            background: white;
+            color: var(--primary-pink);
+            box-shadow: 0 0 20px var(--primary-pink);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 50px;
+            border-top: 1px solid var(--dark-pink);
+            margin-top: 50px;
+            font-size: 0.8rem;
+            color: #555;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Velvet Nights</div>
+        <div style="font-size: 0.9rem; letter-spacing: 1px;">PRIVATE & DISCREET</div>
+    </nav>
+
+    <header class="hero">
+        <h1>Unforgettable Elegance</h1>
+        <p>A night of luxury tailored strictly for you.</p>
+    </header>
+
+    <section id="gallery">
+        <h2 class="section-title">The Gallery</h2>
+        <div class="gallery">
+            <!-- Images 1 to 12 -->
+            <div class="gallery-item"><img src="img-1.jpg" alt="Model 1"></div>
+            <div class="gallery-item"><img src="img-2.jpg" alt="Model 2"></div>
+            <div class="gallery-item"><img src="img-3.jpg" alt="Model 3"></div>
+            <div class="gallery-item"><img src="img-4.jpg" alt="Model 4"></div>
+            <div class="gallery-item"><img src="img-5.jpg" alt="Model 5"></div>
+            <div class="gallery-item"><img src="img-6.jpg" alt="Model 6"></div>
+            <div class="gallery-item"><img src="img-7.jpg" alt="Model 7"></div>
+            <div class="gallery-item"><img src="img-8.jpg" alt="Model 8"></div>
+            <div class="gallery-item"><img src="img-9.jpg" alt="Model 9"></div>
+            <div class="gallery-item"><img src="img-10.jpg" alt="Model 10"></div>
+            <div class="gallery-item"><img src="img-11.jpg" alt="Model 11"></div>
+            <div class="gallery-item"><img src="img-12.jpg" alt="Model 12"></div>
+        </div>
+    </section>
+
+    <section class="pricing" id="rates">
+        <h2 class="section-title">Service Rates</h2>
+        <div class="pricing-grid">
+            
+            <!-- Solo -->
+            <div class="price-card">
+                <h3>Solo Session</h3>
+                <span class="cost">$300</span>
+                <ul>
+                    <li>1-2 Hours Duration</li>
+                    <li>Private Meeting</li>
+                    <li>Complimentary Drinks</li>
+                </ul>
+                <a href="#" class="btn-book">Book Now</a>
+            </div>
+
+            <!-- One Night -->
+            <div class="price-card" style="border-width: 2px; transform: scale(1.05); border-color: var(--primary-pink);">
+                <div style="position:absolute; top:-15px; left:50%; transform:translateX(-50%); background:var(--primary-pink); padding:2px 15px; font-size:0.7rem;">POPULAR</div>
+                <h3>One Night</h3>
+                <span class="cost">$800</span>
+                <ul>
+                    <li>Evening to Midnight</li>
+                    <li>Dinner Accompaniment</li>
+                    <li>Full Personal Attention</li>
+                </ul>
+                <a href="#" class="btn-book">Book Now</a>
+            </div>
+
+            <!-- Full Night -->
+            <div class="price-card">
+                <h3>Full Night</h3>
+                <span class="cost">$1,500</span>
+                <ul>
+                    <li>12 Hour Experience</li>
+                    <li>Breakfast Included</li>
+                    <li>Total Discretion</li>
+                </ul>
+                <a href="#" class="btn-book">Book Now</a>
+            </div>
+
+            <!-- Group -->
+            <div class="price-card">
+                <h3>Group / Party</h3>
+                <span class="cost">$2,500+</span>
+                <ul>
+                    <li>Custom Arrangements</li>
+                    <li>Multiple Companions</li>
+                    <li>Event Hosting</li>
+                </ul>
+                <a href="#" class="btn-book">Inquire</a>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Velvet Nights. All rights reserved.</p>
+        <p>Strictly 18+ | Privacy Guaranteed</p>
+    </footer>
+
+</body>
+</html>
